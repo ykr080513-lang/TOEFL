@@ -1,5 +1,43 @@
 [
   {
+    "title": "Tundra",
+    "cat": "Biology & Ecology",
+    "terms": [
+      [
+        "climate",
+        "气候"
+      ],
+      [
+        "atmosphere",
+        "大气层"
+      ],
+      [
+        "ecosystem",
+        "生态系统"
+      ],
+      [
+        "carbon",
+        "碳"
+      ],
+      [
+        "biodiversity",
+        "生物多样性"
+      ],
+      [
+        "habitat",
+        "栖息地"
+      ]
+    ],
+    "paras": [
+      "In physical geography, a tundra () is a type of biome where tree growth is hindered by frigid temperatures and short growing seasons. There are three regions and associated types of tundra: Arctic, Alpine, and Antarctic.",
+      "Tundra vegetation is composed of dwarf shrubs, sedges, grasses, mosses, and lichens. Scattered trees grow in some tundra regions. The ecotone (or ecological boundary region) between the tundra and the forest is known as the tree line or timberline. The tundra soil is rich in nitrogen and phosphorus. The soil also contains large amounts of biomass and decomposed biomass that has been stored as methane and carbon dioxide in the permafrost, making the tundra soil a carbon sink. As global warming heats the ecosystem and causes soil thawing, the permafrost carbon cycle accelerates and releases much of these soil-contained greenhouse gases into the atmosphere, creating a feedback cycle that contributes to climate change.",
+      "The word comes from the Russian \"ту́ндра\" (tundra) though not entirely certain, may be a borrowing of a Sámi word ultimately from Proto-Sami *tuontër \"fell\" related to Finnish tunturi \"treeless plain\" and tanner \"hard ground\". First attestation in English was in 1824 spelled \"toundra\", possibly indicating a borrowing from French.",
+      "Arctic tundra occurs in the far Northern Hemisphere (Arctic), north of the taiga belt. The word \"tundra\" usually refers only to the areas where the subsoil is permafrost, or permanently frozen soil. (It may also refer to the treeless plain in general so that northern Sápmi would be included.) Permafrost tundra includes vast areas of northern Russia and Canada. The polar tundra is home to several peoples who are mostly nomadic reindeer herders, such as the Nganasan and Nenets in the permafrost area (and the Sámi in Sápmi).",
+      "Arctic tundra contains areas of stark landscape and is frozen for much of the year. The soil there is frozen from 25 to 90 cm (10 to 35 in) down, making it impossible for trees to grow there. Instead, bare and sometimes rocky land can only support certain kinds of Arctic vegetation, low-growing plants such as moss, heath (Ericaceae varieties such as crowberry and black bearberry), and lichen.",
+      "There are two main seasons, winter and summer, in the polar tundra areas. During the winter it is very cold, dark, and windy with the average temperature around −28 °C (−18 °F), sometimes dipping as low as −50 °C (−58 °F). However, extreme cold temperatures on the tundra generally do not drop as low as those experienced in taiga areas further south (for example, Russia's, Canada's, and Alaska's lowest temperatures were recorded in locations south of the tree line). During the summer, temperatures rise somewhat, and the top layer of seasonally-frozen soil melts, leaving the ground very soggy. The tundra is covered in marshes, lakes, bogs, and streams during the warm months. Generally daytime temperatures during the summer rise to about 12 °C (54 °F) but can often drop to 3 °C (37 °F) or even below freezing. Arctic tundras are sometimes the subject of habitat conservation programs. In Canada and Russia, many of these areas are protected through a national biodiversity action plan."
+    ]
+  },
+  {
     "title": "Dendrochronology",
     "cat": "Climate History",
     "terms": [
