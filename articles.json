@@ -1,5 +1,26 @@
 [
   {
+    "title": "Beaver",
+    "cat": "Biology & Ecology",
+    "terms": [
+      [
+        "ecosystem",
+        "生态系统"
+      ],
+      [
+        "species",
+        "物种"
+      ]
+    ],
+    "paras": [
+      "Beavers (genus Castor) are large semiaquatic rodents of the Northern Hemisphere. There are two extant species: the North American beaver (Castor canadensis) and the Eurasian beaver (C. fiber). Beavers are the second-largest living rodents, after capybaras, weighing up to 50 kg (110 lb). They have stout bodies with large heads, long chisel-like incisors, brown or gray fur, hand-like front feet, webbed back feet, and tails that are flat and scaly. The two species differ in skull and tail shape and fur color. Beavers can be found in a number of freshwater habitats, such as rivers, streams, lakes and ponds. They are herbivorous, consuming tree bark, aquatic plants, grasses and sedges.",
+      "Beavers build dams and lodges using tree branches, vegetation, rocks and mud; they chew down trees for building material. Dams restrict water flow, forming ponds. Lodges, which are usually built in ponds, serve as shelters. Their infrastructure creates wetlands used by many other species, and because of their effect on other organisms in the ecosystem, beavers are considered a keystone species. Adult males and females live in monogamous pairs with their offspring. After their first year, the young help their parents repair dams and lodges; older siblings may also help raise newly born offspring. Beavers hold territories and mark them using scent mounds made of mud, debris, and castoreum—a liquid substance excreted through the beaver's urethra-based castor sacs. Beavers can also recognize their kin by their anal gland secretions and are more likely to tolerate them as neighbors.",
+      "Historically, beavers have been hunted for their fur, meat, and castoreum. Castoreum has been used in medicine, perfume, and food flavoring; beaver pelts have been a major driver of the fur trade. Before protections began in the 19th and early 20th centuries, overhunting had nearly exterminated both species. Their populations have since rebounded, and they are listed as species of least concern by the IUCN Red List of mammals. In human culture, the beaver symbolizes industriousness, especially in connection with construction; it is the national animal of Canada.",
+      "The English word beaver comes from the Old English word beofor or befor and is connected to the German word biber and the Dutch word bever. The ultimate origin of the word is an Indo-European root for 'brown'. Cognates of beaver are the source for several European placenames, including those of Beverley, Bièvres, Biberbach, Biebrich, Bibra, Bibern, Bibrka, Bobr, Bober, Bóbrka, Bjurholm, Bjurälven, and Bjurum. The genus name Castor has its origin in the Greek word κάστωρ kastōr and translates as 'beaver'.",
+      "Carl Linnaeus coined the genus name Castor as well as the specific (species) epithet fiber for the Eurasian species. German zoologist Heinrich Kuhl coined C. canadensis in 1820. Many scientists considered both names synonymous for one same species until the 1970s, when chromosomal evidence became available confirming both as separate where the Eurasian has 48 chromosomes, while the North American has 40. The difference in chromosome numbers prevents them from interbreeding. Twenty-five subspecies have been classified for C. canadensis, and nine have been classified for C. fiber."
+    ]
+  },
+  {
     "title": "Climate change",
     "cat": "Climate History",
     "terms": [
