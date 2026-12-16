@@ -1,5 +1,31 @@
 [
   {
+    "title": "Western honey bee",
+    "cat": "Biology & Ecology",
+    "terms": [
+      [
+        "evolution",
+        "演化"
+      ],
+      [
+        "species",
+        "物种"
+      ]
+    ],
+    "paras": [
+      "The western honey bee (Apis mellifera) is the most common of the 7–12 species of honey bees worldwide. The genus name Apis is Latin for 'bee', and mellifera is the Latin for 'honey-bearing' or 'honey-carrying', referring to the species' production of honey.",
+      "Like all honey bee species, the western honey bee is eusocial, creating colonies with a single fertile female (or \"queen\"), many normally non-reproductive females or \"workers\", and a small proportion of fertile males or \"drones\". Individual colonies can house tens of thousands of bees. Colony activities are organized by complex communication between individuals, through both pheromones and the waggle dance.",
+      "The western honey bee was one of the first domesticated insects, and it is the primary species maintained by beekeepers to this day for both its honey production and pollination activities. With human assistance, the western honey bee now occupies every continent except Antarctica. Western honey bees are threatened by pests and diseases, especially the Varroa mite and colony collapse disorder. As of 2025, the western honey bee was assessed as \"Data Deficient\" on the IUCN Red List.",
+      "Western honey bees are an important model organism in scientific studies, particularly in the fields of social evolution, learning, and memory; they are also used in studies of pesticide toxicity, especially via pollen, to assess non-target impacts of commercial pesticides.",
+      "The western honey bee can be found on every continent except Antarctica. The species is believed to have originated in Africa or Asia, and it spread naturally through Africa, the Middle East and Europe. Humans are responsible for its considerable additional range, introducing European subspecies into North America (early 1600s), South America, Australia, New Zealand, and eastern Asia.",
+      "Western honey bees adapted to the local environments as they spread geographically. These adaptations include synchronizing colony cycles to the timing of local flower resources, forming a winter cluster in colder climates, migratory swarming in Africa, and enhanced foraging behavior in desert areas. All together, these variations resulted in 31 recognized subspecies.",
+      "Previously it was believed that the various subspecies were all cross-fertile, but in 2013 it was found that the A. m. mellifera queens do not mate with non-A. m. mellifera drones.",
+      "The subspecies are divided into four major branches, based on work by Ruttner and confirmed by mitochondrial DNA analysis. African subspecies belong to branch A, northwestern European subspecies to branch M, south-eastern European subspecies to branch C and Middle Eastern subspecies to branch O.",
+      "Unlike most other bee species, western honey bees have perennial colonies which persist year after year. Because of this high degree of sociality and permanence, western honey bee colonies can be considered superorganisms. This means that reproduction of the colony, rather than individual bees, is the biologically significant unit. Western honey bee colonies reproduce through a process called \"swarming\".",
+      "In most climates, western honey bees swarm in the spring and early summer, when there is an abundance of blooming flowers from which to collect nectar and pollen. In response to these favorable conditions, the hive creates one to two dozen new queens. Just as the pupal stages of these \"daughter queens\" are nearly complete, the old queen and approximately two-thirds of the adult workers leave the colony in a swarm, traveling some distance to find a new location suitable for building a hive (e.g., a hollow tree trunk). In the old colony, the daughter queens often start \"piping\", just prior to emerging as adults, and, when the daughter queens eventually emerge, they fight each other until only one remains; the survivor then becomes the new queen. If one of the sisters emerges before the others, she may kill her siblings while they are still pupae, before they have a chance to emerge as adults."
+    ]
+  },
+  {
     "title": "Sun",
     "cat": "Astronomy & Space Science",
     "terms": [
