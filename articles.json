@@ -1,5 +1,43 @@
 [
   {
+    "title": "Speciation",
+    "cat": "Paleontology & Evolution",
+    "terms": [
+      [
+        "crust",
+        "地壳"
+      ],
+      [
+        "extinction",
+        "灭绝"
+      ],
+      [
+        "evolution",
+        "演化"
+      ],
+      [
+        "habitat",
+        "栖息地"
+      ],
+      [
+        "species",
+        "物种"
+      ]
+    ],
+    "paras": [
+      "Speciation is the evolutionary process by which populations evolve to become distinct species. The biologist Orator F. Cook coined the term in 1906 for cladogenesis, the splitting of lineages, as opposed to anagenesis, phyletic evolution within lineages. Charles Darwin was the first to describe the role of natural selection in speciation in his 1859 book On the Origin of Species. He also identified sexual selection as a likely mechanism, but found it problematic.",
+      "The language of speciation has grown more complex. Debate over classification schemes on the mechanisms of speciation and reproductive isolation continue.",
+      "There are four geographic modes of speciation in nature, based on the extent to which speciating populations are isolated from one another: allopatric, peripatric, parapatric, and sympatric. Whether genetic drift is a minor or major contributor to speciation is the subject of much ongoing discussion.",
+      "Rapid sympatric speciation can take place through polyploidy, such as by doubling of chromosome number; the result is progeny which are immediately reproductively isolated from the parent population. New species can also be created through hybridization, followed by reproductive isolation, if the hybrid is favoured by natural selection.",
+      "Biologists and taxonomists have made many attempts to define species, beginning from morphology and moving towards genetics. Early taxonomists such as Linnaeus had no option but to describe what they saw: this was later formalised as the typological or morphological species concept.",
+      "Charles Darwin believed that species were a convenient arbitrary construct, linguistic in essence. In On the Origin of Species (1859), Darwin interpreted biological evolution in terms of natural selection, but was perplexed by the clustering of organisms into species. Chapter 6 of Darwin's book is entitled \"Difficulties of the Theory\". In discussing these \"difficulties\" he noted",
+      "Firstly, why, if species have descended from other species by insensibly fine gradations, do we not everywhere see innumerable transitional forms? Why is not all nature in confusion instead of the species being, as we see them, well defined?",
+      "This dilemma can be described as the absence or rarity of transitional varieties in habitat space.",
+      "Another dilemma, related to the first one, is the absence or rarity of transitional varieties in time. Darwin pointed out that by the theory of natural selection \"innumerable transitional forms must have existed\", and wondered \"why do we not find them embedded in countless numbers in the crust of the earth\". That clearly defined species actually do exist in nature in both space and time implies that some fundamental feature of natural selection operates to generate and maintain species.",
+      "It has been argued that the resolution of Darwin's first dilemma lies in the fact that out-crossing sexual reproduction has an intrinsic cost of rarity. The cost of rarity arises as follows. If, on a resource gradient, a large number of separate species evolve, each exquisitely adapted to a very narrow band on that gradient, each species will, of necessity, consist of very few members. Finding a mate under these circumstances may present difficulties when many of the individuals in the neighborhood belong to other species. Under these circumstances, if any species' population size happens, by chance, to increase (at the expense of one or other of its neighboring species, if the environment is saturated), this will immediately make it easier for its members to find sexual partners. The members of the neighboring species, whose population sizes have decreased, experience greater difficulty in finding mates, and therefore form pairs less frequently than the larger species. This has a snowball effect, with large species growing at the expense of the smaller, rarer species, eventually driving them to extinction. Eventually, only a few species remain, each distinctly different from the other. Rarity not only imposes the risk of failure to find a mate, but it may also incur indirect costs, such as the resources expended or risks taken to seek out a partner at low population densities."
+    ]
+  },
+  {
     "title": "Bioluminescence",
     "cat": "Biology & Ecology",
     "terms": [
