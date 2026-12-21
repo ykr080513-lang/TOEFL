@@ -1,5 +1,44 @@
 [
   {
+    "title": "Extinction event",
+    "cat": "Paleontology & Evolution",
+    "terms": [
+      [
+        "extinction",
+        "灭绝"
+      ],
+      [
+        "climate",
+        "气候"
+      ],
+      [
+        "oxygen",
+        "氧气"
+      ],
+      [
+        "carbon",
+        "碳"
+      ],
+      [
+        "biodiversity",
+        "生物多样性"
+      ],
+      [
+        "volcanic",
+        "火山的"
+      ]
+    ],
+    "paras": [
+      "An extinction event (also known as a mass extinction or biotic crisis) is a widespread and rapid decrease in the biodiversity on Earth. Such an event is identified by a sharp fall in the diversity and abundance of multicellular organisms. It occurs when the rate of extinction increases with respect to the background extinction rate and the rate of speciation.",
+      "Estimates of the number of major mass extinctions in the last 540 million years range from as few as five to more than twenty. These differences stem from disagreement as to what constitutes a \"major\" extinction event, and the data chosen to measure past diversity.",
+      "In a landmark paper published in 1982, Jack Sepkoski and David M. Raup identified five particular geological intervals with excessive diversity loss. They were originally identified as outliers on a general trend of decreasing extinction rates during the Phanerozoic, but as more stringent statistical tests have been applied to the accumulating data, it has been established that in the current Phanerozoic Eon, multicellular animal life has experienced at least five major and many minor mass extinctions. The \"Big Five\" cannot be so clearly defined, but rather appear to represent the largest (or some of the largest) of a relatively smooth continuum of extinction events.",
+      "The \"Big Five\" of the Phanerozoic Eon were anciently preceded by the presumed far more extensive mass extinction of microbial life during the Great Oxidation Event (also known as the Oxygen Catastrophe) early in the Proterozoic Eon. At the end of the Ediacaran and just before the Cambrian explosion, yet another Proterozoic extinction event (of unknown magnitude) is speculated to have ushered in the Phanerozoic. Several events in the Cambrian and early Ordovician meet or exceed the \"Big Five\" in proportional severity, though overall diversity was rather low until the Great Ordovician Biodiversification Event (GOBE). Sepkoski and Raup (1982) initially tracked absolute (rather than proportional) extinction, so their biodiversity estimates overlooked events prior to the GOBE.",
+      "The Late Ordovician mass extinction (LOME) was probably a two-pulse event just prior to and at the Ordovician–Silurian transition. The first pulse corresponds to a cooling event and large Southern glaciation, while the second coincided with the thaw. Together, they killed off 27% of all families, 45-46% of all genera and 71% of all species.",
+      "In May 2020, studies suggested that the causes of the mass extinction were global warming, related to volcanism, and anoxia, and not, as considered earlier, cooling and glaciation. However, this is at odds with numerous previous studies, which have indicated global cooling as the primary driver, at least for the first pulse. Most recently, the deposition of volcanic ash has been suggested to be the trigger for reductions in atmospheric carbon dioxide leading to the glaciation and anoxia observed in the geological record.",
+      "The Late Devonian was an epoch with high diversity loss, concentrated into two major extinction events. Scientists have linked both extinctions to anoxic events, where seawater is deprived of oxygen on a global scale. These anoxic events may have been caused by a combination of volcanic activity, weathering due to land plants, and climate change, though the exact details are still debated."
+    ]
+  },
+  {
     "title": "Erosion",
     "cat": "Geology & Earth Science",
     "terms": [
