@@ -1,5 +1,31 @@
 [
   {
+    "title": "Mid-ocean ridge",
+    "cat": "Geology & Earth Science",
+    "terms": [
+      [
+        "tectonic",
+        "板块构造的"
+      ],
+      [
+        "crust",
+        "地壳"
+      ],
+      [
+        "mantle",
+        "地幔"
+      ]
+    ],
+    "paras": [
+      "A mid-ocean ridge (MOR) is a seafloor mountain system formed by plate tectonics. It typically has a depth of about 2,600 meters (8,500 ft) and rises about 2,000 meters (6,600 ft) above the deepest portion of an ocean basin. This feature is where seafloor spreading takes place along a divergent plate boundary. The rate of seafloor spreading determines the morphology of the crest of the mid-ocean ridge and its width in an ocean basin.",
+      "The production of new seafloor and oceanic lithosphere results from mantle upwelling in response to plate separation. The melt rises as magma at the linear weakness between the separating plates, and emerges as lava, creating new oceanic crust and lithosphere upon cooling.",
+      "The first discovered mid-ocean ridge was the Mid-Atlantic Ridge, which is a spreading center that bisects the North and South Atlantic basins; its location was the reason for the name \"mid-ocean ridge\". Most oceanic spreading centers are not in the middle of their hosting ocean basins, but are traditionally called mid-ocean ridges regardless.",
+      "Mid-ocean ridges around the globe are linked by plate tectonic boundaries and the trace of the ridges across the ocean floor appears similar to the seam of a baseball. Most mid-ocean ridges of the world are connected and form the Ocean Ridge, a global mid-oceanic ridge system that is part of every ocean, making it the longest mountain range in the world. The continuous mountain range is 65,000 km (40,400 mi) long (several times longer than the Andes, the longest continental mountain range), and the total length of the oceanic ridge system is 80,000 km (49,700 mi) long.",
+      "At the spreading center on a mid-ocean ridge, the depth of the seafloor is approximately 2,600 meters (8,500 ft). On the ridge flanks, the depth of the seafloor (or the height of a location on a mid-ocean ridge above a base-level) is correlated with its age (age of the lithosphere where depth is measured). The depth-age relation can be modeled by the cooling of a lithosphere plate or mantle half-space. A good approximation is that the depth of the seafloor at a location on a spreading mid-ocean ridge is proportional to the square root of the age of the seafloor. The overall shape of ridges results from Pratt isostasy: close to the ridge axis, there is a hot, low-density mantle supporting the oceanic crust. As the oceanic plate cools, away from the ridge axis, the oceanic mantle lithosphere (the colder, denser part of the mantle that, together with the crust, comprises the oceanic plates) thickens, and the density increases. Thus older seafloor is underlain by denser material and is deeper.",
+      "Spreading rate is the rate at which an ocean basin widens due to seafloor spreading. Rates can be computed by mapping marine magnetic anomalies that span mid-ocean ridges. As crystallized basalt extruded at a ridge axis cools below Curie points of appropriate iron-titanium oxides, magnetic field directions parallel to the Earth's magnetic field are recorded in those oxides. The orientations of the field preserved in the oceanic crust comprise a record of directions of the Earth's magnetic field with time. Because the field has reversed directions at known intervals throughout its history, the pattern of geomagnetic reversals in the ocean crust can be used as an indicator of age; given the crustal age and distance from the ridge axis, spreading rates can be calculated."
+    ]
+  },
+  {
     "title": "Extinction event",
     "cat": "Paleontology & Evolution",
     "terms": [
