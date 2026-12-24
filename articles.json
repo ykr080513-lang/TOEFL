@@ -1,5 +1,26 @@
 [
   {
+    "title": "Great Red Spot",
+    "cat": "Astronomy & Space Science",
+    "terms": [
+      [
+        "atmosphere",
+        "大气层"
+      ],
+      [
+        "radiation",
+        "辐射"
+      ]
+    ],
+    "paras": [
+      "The Great Red Spot is a persistent, elliptical high-pressure region in the atmosphere of the planet Jupiter, producing the largest anticyclonic storm in the Solar System. It is the most recognizable feature on Jupiter owing to its red-orange color, whose origin is due to a sunburn effect, in which high-altitude chemical compounds are blasted by solar radiation. Located 22 degrees south of Jupiter's equator, it produces wind speeds up to 496 km/h (308 mph). It was first observed in September 1831, with 60 recorded observations between then and 1878, when continuous observations began. A similar spot was observed from 1665 to 1713; if this is the same storm, it has existed for at least 361 years, but a study from 2024 suggested this is not the case.",
+      "The Great Red Spot may have existed before 1664, but it could be that the present spot was first seen only in 1830, and was well studied only after a prominent appearance in 1879. The storm that was seen in the 17th century may have been different from the storm that exists today. A long gap separates its period of current study after 1830 from the 17th century discovery. It is unknown whether the original spot dissipated and reformed, whether it faded away, or whether observers between the late 17th century and early 19th century simply failed to study and record it.",
+      "The first sighting of the Great Red Spot is often credited to Robert Hooke, who described a spot on the planet in May 1664. However, it is likely that what Hooke observed was not only in another belt altogether (the North Equatorial Belt, as opposed to the South Equatorial Belt, current home of the Great Red Spot), but also that it was the shadow of a transiting moon, most likely Callisto's. In the following year, Giovanni Cassini describes \"a permanent [spot] which was often seen to return in the same place with the same size and shape\", calculating its rotation period to be 9 h 56 min. With fluctuations in visibility, Cassini's spot was observed from 1665 to 1713, but the 48-year observational gap makes the identity of the two spots inconclusive. Because of the older spot's shorter observational history and slower motion than the modern spot, it is difficult to conclude that they are the same.",
+      "A minor mystery concerns a Jovian spot depicted in a 1711 canvas by Donato Creti, which is exhibited in the Vatican. It is part of a series of panels in which different (magnified) heavenly bodies serve as backdrops for various Italian scenes, all overseen by the astronomer Eustachio Manfredi for accuracy, Creti's painting is the first known depiction of a large spot on Jupiter as red (albeit raised to the Jovian northern hemisphere due to an optical inversion inherent to the era's telescopes). No Jovian feature was explicitly described in writing as red before the late 19th century.",
+      "The Great Red Spot has been frequently observed since 5 September 1831, with over 60 observations recorded by 1879, when it came into popular prominence. Since then, it has been under continuous observation."
+    ]
+  },
+  {
     "title": "Dream",
     "cat": "Neuroscience & Psychology",
     "terms": [
