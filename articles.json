@@ -1,5 +1,30 @@
 [
   {
+    "title": "Seed dispersal",
+    "cat": "Biology & Ecology",
+    "terms": [
+      [
+        "species",
+        "物种"
+      ],
+      [
+        "nutrient",
+        "营养物质"
+      ]
+    ],
+    "paras": [
+      "In spermatophytic plants, seed dispersal is the movement, spread or transport of seeds away from the parent plant. Plants have limited mobility and rely upon a variety of dispersal vectors to transport their seeds, including both abiotic vectors, such as wind and water, and living (biotic) vectors such as birds and mammals. Seeds can be dispersed away from the parent plant individually or collectively, as well as dispersed in both space and time.",
+      "The patterns of seed dispersal are determined in large part by the dispersal mechanism and this has important implications for the demographic and genetic structure of plant populations, as well as migration patterns and species interactions.",
+      "Seed dispersal may be achieved through the use of gravity, water, wind, or animals. It can also be achieved through explosive dehiscence. Some plants are serotinous and only disperse their seeds in response to an environmental stimulus. These modes are typically inferred based on adaptations, such as wings or fleshy fruit. However, this simplified view may ignore complexity in dispersal. Plants can disperse via modes without possessing the typical associated adaptations and plant traits may be multifunctional.",
+      "Seed dispersal is likely to have several benefits for different plant species. Seeds are more likely to survive the farther they are from the parent plant. This higher survival rate may result from the actions of density-dependent seed and seedling predators and pathogens, which often target the high concentrations of seeds found beneath parent plants. Competition with adult plants may also be lower when seeds are deposited a distance away from their parent.",
+      "Seed dispersal also allows plants to reach specific habitats that are favorable for survival, a hypothesis known as directed dispersal. For example, Ocotea endresiana (Lauraceae) is a tree species from Latin America which is dispersed by several species of birds, including the three-wattled bellbird. Male bellbirds perch on dead trees in order to attract mates, and often defecate seeds beneath these perches where the seeds have higher probabilities of survival because of better light conditions and escape from fungal pathogens.",
+      "In the case of fleshy-fruited plants, seed-dispersal in animal guts (endozoochory) often enhances the amount, the speed, and the asynchrony of germination, which can have important plant benefits.",
+      "Seeds dispersed by ants (myrmecochory) are not only dispersed short distances but are also buried underground by the ants. These seeds can thus avoid adverse environmental effects such as fire or drought, reach nutrient-rich microsites and survive longer than other seeds. These features are peculiar to myrmecochory, which may thus provide additional benefits not present in other dispersal modes.",
+      "Seed dispersal may also allow plants to colonize vacant habitats and even new geographic regions. Dispersal distances and deposition sites depend on the movement range of the disperser, and longer dispersal distances are sometimes accomplished through diplochory, the sequential dispersal by two or more different dispersal mechanisms. In fact, recent evidence suggests that the majority of seed dispersal events involves more than one dispersal phase.",
+      "Seed dispersal is sometimes split into autochory (when dispersal is attained using the plant's own means) and allochory (when obtained through external means)."
+    ]
+  },
+  {
     "title": "Invasive species",
     "cat": "Biology & Ecology",
     "terms": [
